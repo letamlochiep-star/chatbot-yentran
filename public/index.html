@@ -415,22 +415,25 @@ button { cursor: pointer; border: none; outline: none; }
 /* DOODLE FORMULAS IN HERO */
 .hero-doodle {
   position: absolute;
-  color: #3c8c70;
-  font-size: 13.5px;
+  color: #1e7058;
+  font-size: 11.5px;
   font-weight: 700;
   pointer-events: none;
-  background: rgba(255, 255, 255, 0.7);
-  padding: 3px 8px;
-  border-radius: 8px;
-  border: 1px dashed rgba(60, 140, 112, 0.3);
+  background: rgba(255, 255, 255, 0.92);
+  padding: 4px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(40, 160, 120, 0.25);
+  box-shadow: 0 4px 12px rgba(20, 78, 60, 0.08);
   backdrop-filter: blur(4px);
+  z-index: 3;
+  white-space: nowrap;
 }
-.doodle-top-left { top: 10px; left: 0; }
-.doodle-mid-left { top: 90px; left: -10px; }
-.doodle-bot-left { bottom: 15px; left: -5px; }
-.doodle-top-right { top: 12px; right: 0; }
-.doodle-mid-right { top: 85px; right: -5px; }
-.doodle-bot-right { bottom: 8px; right: -15px; }
+.doodle-top-left { top: 8px; left: -12px; }
+.doodle-mid-left { top: 100px; left: -25px; }
+.doodle-bot-left { bottom: 12px; left: -12px; }
+.doodle-top-right { top: 8px; right: -12px; }
+.doodle-mid-right { top: 100px; right: -25px; }
+.doodle-bot-right { bottom: 12px; right: -12px; }
 
 /* TEACHER SPEECH BUBBLE ROW */
 .teacher-bubble-row {
@@ -1225,6 +1228,7 @@ button { cursor: pointer; border: none; outline: none; }
 }
 @media (max-width: 860px) {
   .app-container { flex-direction: column; }
+  .hero-doodle { display: none; }
   .sidebar {
     width: 100%;
     min-width: 100%;
